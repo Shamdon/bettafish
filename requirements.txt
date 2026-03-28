@@ -38,7 +38,7 @@ aiosqlite==0.21.0
 redis>=4.6.0
 SQLAlchemy==2.0.35
 asyncpg==0.29.0
-cryptography==42.0.7
+cryptography==46.0.6
 
 # ===== 爬虫相关 =====
 playwright==1.45.0
